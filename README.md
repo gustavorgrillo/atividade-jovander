@@ -88,4 +88,4 @@ docker run -d \
 
 ## Observacao importante
 
-O GitHub publico do usuario ainda precisa receber estes arquivos para que o `git clone` do Dockerfile funcione diretamente contra o repositiorio remoto. Enquanto isso, o Dockerfile possui um fallback local apenas para validacao nesta maquina, sem alterar o requisito final da atividade.
+Depois de realizar o deploy na EC2, substitua o placeholder `http://IP_PUBLICO_DA_EC2` pela URL real da instancia no README do Docker Hub, para deixar a entrega 100% aderente ao enunciado.
